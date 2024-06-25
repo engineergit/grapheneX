@@ -30,7 +30,6 @@ instance/
 .webassets-cache
 
 # Environments / Secrets
-.env
 .venv
 env/
 venv/
@@ -39,5 +38,6 @@ env.bak/
 venv.bak/
 
 # Editor files
-.vscode
 .idea/
+config.bat
+node_modules
